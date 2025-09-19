@@ -1,0 +1,308 @@
+{
+	"id": "b19e69cd-19b2-4db5-a885-93d44a91b2a7",
+	"name": "My API Test Collection Fake API",
+	"timestamp": "2025-09-19T06:29:19.032Z",
+	"collection_id": "22303657-91e536db-1a1b-44e5-ab77-61551971f2be",
+	"folder_id": 0,
+	"environment_id": "22303657-2ea83f0d-77a1-441b-9408-c16aac9d34ca",
+	"totalPass": 0,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-09-19T06:29:12.766Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "c42d427f-94db-4f5f-8e40-a5596df99e8a",
+			"name": "Add a New User",
+			"url": "https://fakestoreapi.com/users",
+			"time": 539,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				539
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "adb8f29d-d7af-4602-8e1d-b0f19443367b",
+			"name": "Delete User",
+			"url": "https://fakestoreapi.com/users/1",
+			"time": 377,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				377
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "6cf3e86b-7316-4046-9ddc-35449e8d3947",
+			"name": "Login",
+			"url": "https://fakestoreapi.com/auth/login",
+			"time": 439,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				439
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "e695db3d-5ab4-4e38-89ab-4efb2edc4b4e",
+			"name": "Create Product One",
+			"url": "https://fakestoreapi.com/products",
+			"time": 232,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				232
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "317602b7-6d33-412b-8bca-5565f4edcb3f",
+			"name": "Create Product two",
+			"url": "https://fakestoreapi.com/products",
+			"time": 232,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				232
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "fd60ac1c-d65a-407c-b881-8eebe8f5d926",
+			"name": "Create Product three",
+			"url": "https://fakestoreapi.com/products",
+			"time": 306,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				306
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "c1032ab8-5034-4a89-b011-1b7006e13b9c",
+			"name": "Delete Product 1",
+			"url": "https://fakestoreapi.com/products/21",
+			"time": 228,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				228
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "fde7ef63-074a-4863-a83b-b72481554cca",
+			"name": "Delete Product 2",
+			"url": "https://fakestoreapi.com/products/21",
+			"time": 232,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				232
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "a6f5266e-22c6-4482-94bc-d677736a98d6",
+			"name": "Delete Product 3",
+			"url": "https://fakestoreapi.com/products/21",
+			"time": 232,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				232
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "38f3421b-05cd-4a12-a87a-a77cc7df3bec",
+			"name": "Create Cart",
+			"url": "https://fakestoreapi.com/carts",
+			"time": 234,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				234
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "53f8fb77-72f0-4c86-99a1-ff489ff098ad",
+			"name": "Add Product in Cart",
+			"url": "https://fakestoreapi.com/carts/11",
+			"time": 312,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				312
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "eaf159e6-db59-4900-83dc-032ec5b47638",
+			"name": "Update Cart Replace 3rd with 2nd",
+			"url": "https://fakestoreapi.com/carts/11",
+			"time": 233,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				233
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "3561ba7c-abf9-475b-88db-95821ce2be6c",
+			"name": "Delete Cart",
+			"url": "https://fakestoreapi.com/carts/11",
+			"time": 327,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				327
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 3923,
+	"collection": {
+		"requests": [
+			{
+				"id": "c42d427f-94db-4f5f-8e40-a5596df99e8a",
+				"method": "POST"
+			},
+			{
+				"id": "adb8f29d-d7af-4602-8e1d-b0f19443367b",
+				"method": "DELETE"
+			},
+			{
+				"id": "6cf3e86b-7316-4046-9ddc-35449e8d3947",
+				"method": "POST"
+			},
+			{
+				"id": "e695db3d-5ab4-4e38-89ab-4efb2edc4b4e",
+				"method": "POST"
+			},
+			{
+				"id": "317602b7-6d33-412b-8bca-5565f4edcb3f",
+				"method": "POST"
+			},
+			{
+				"id": "fd60ac1c-d65a-407c-b881-8eebe8f5d926",
+				"method": "POST"
+			},
+			{
+				"id": "c1032ab8-5034-4a89-b011-1b7006e13b9c",
+				"method": "DELETE"
+			},
+			{
+				"id": "fde7ef63-074a-4863-a83b-b72481554cca",
+				"method": "DELETE"
+			},
+			{
+				"id": "a6f5266e-22c6-4482-94bc-d677736a98d6",
+				"method": "DELETE"
+			},
+			{
+				"id": "38f3421b-05cd-4a12-a87a-a77cc7df3bec",
+				"method": "POST"
+			},
+			{
+				"id": "53f8fb77-72f0-4c86-99a1-ff489ff098ad",
+				"method": "PUT"
+			},
+			{
+				"id": "eaf159e6-db59-4900-83dc-032ec5b47638",
+				"method": "PUT"
+			},
+			{
+				"id": "3561ba7c-abf9-475b-88db-95821ce2be6c",
+				"method": "DELETE"
+			}
+		]
+	}
+}
